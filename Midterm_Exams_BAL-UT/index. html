@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ilocos Sur - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <h1>Ilocos Sur</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Welcome to Ilocos Sur. MABUHAY!</h2>
+    <p>Discover the beauty, culture, and products of Ilocos Sur 2025, MABUHAY!</p>
+  </section>
+
+  <!-- Section 1: Tourist Spots -->
+  <section>
+    <h2>Tourist Spots & Adventures</h2>
+    <div class="tourist">
+      <div>
+        <img src="c:\Users\User\OneDrive\Documents\vigan-heritage.png" alt="Spot 1">
+        <h3>Vigan Heritage Village</h3>
+        <p>A UNESCO World Heritage Site famous for its preserved Spanish colonial and Asian architecture. Walking along Calle Crisologo feels like traveling back in time. A must-visit for cultural lovers.</p>
+        <p>#Vigan #Heritage #Culture #Philippines #Travel</p>
+      </div>
+      <div>
+        <img src="c:\Users\User\OneDrive\Documents\baluarte-zoo.jpg" alt="Spot 2">
+        <h3>Baluarte Zoo</h3>
+        <p>A popular destination for families, Baluarte Zoo showcases exotic animals and attractions. It is a great spot to learn about wildlife conservation while enjoying scenic views.</p>
+        <p>#BaluarteZoo #Wildlife #FamilyTrip #IlocosSur #Adventure</p>
+      </div>
+      <div>
+        <img src="c:\Users\User\OneDrive\Documents\sta_maria_church06-ssd-cover.jpg" alt="Spot 3">
+        <h3>Santa Maria Church</h3>
+        <p>This centuries-old church is another UNESCO World Heritage Site. Known for its unique architecture and religious significance, it represents Ilocos’ deep Catholic roots.</p>
+        <p>#SantaMariaChurch #Faith #History #UNESCO #IlocosSur</p>
+      </div>
+    </div>
+  </section>
+   <!-- Section 2: Locale Products -->
+  <section>
+    <h2>Locale Products</h2>
+    <div class="products">
+      <!-- 12 Product Cards -->
+      <div class="card">
+        <img src="c:\Users\User\OneDrive\Documents\vigan_longganisa.jpg" alt="Product 1">
+        <h3>Vigan Longganisa</h3>
+        <p>₱250 / kilo</p>
+        <button onclick="toggleCart(this)">Add to Cart</button>
+        <button onclick="toggleCart(this)">Remove from Cart</button>
+        </div>
+      <div class="card">
+        <img src="c:\Users\User\OneDrive\Documents\vigan-empanada-recipe.jpg" alt="Product 1">
+        <h3>Empanada</h3>
+        <p>₱60</p>
+        <button onclick="toggleCart(this)">Add to Cart</button>
+        <button onclick="toggleCart(this)">Remove from Cart</button>
+        </div>
+      <div class="card">
+        <img src="c:\Users\User\OneDrive\Documents\BagnetW_1_1024x1024.jpg" alt="Product 1">
+        <h3>Bagnet</h3>
+        <p>₱395</p>
+        <button onclick="toggleCart(this)">Add to Cart</button>
+        <button onclick="toggleCart(this)">Remove from Cart</button>
+        </div>
+      <div class="card">
+        <img src="c:\Users\User\OneDrive\Documents\Crispy-Vegetable-Okoy-Recipe-jpg.webp" alt="Product 1">
+        <h3>Okoy</h3>
+        <p>₱40</p>
+        <button onclick="toggleCart(this)">Add to Cart</button>
+        <button onclick="toggleCart(this)">Remove from Cart</button>
+        </div>
+      <div class="card">
+        <img src="c:\Users\User\OneDrive\Documents\pork-chicharon-3-1.jpg" alt="Product 1">
+        <h3>Chicharon</h3>
+        <p>₱80</p>
+        <button onclick="toggleCart(this)">Add to Cart</button>
+        <button onclick="toggleCart(this)">Remove from Cart</button>
+        </div>
+      <div class="card">
+        <img src="c:\Users\User\OneDrive\Documents\royal-bibingka-recipe.jpg" alt="Product 1">
+        <h3>Royal Bibingka</h3>
+        <p>₱250/box</p>
+        <button onclick="toggleCart(this)">Add to Cart</button>
+        <button onclick="toggleCart(this)">Remove from Cart</button>
+        </div>
+      <div class="card">
+        <img src="c:\Users\User\OneDrive\Documents\Tupig-06.jpg" alt="Product 1">
+        <h3>Tupig</h3>
+        <p>₱25</p>
+        <button onclick="toggleCart(this)">Add to Cart</button>
+        <button onclick="toggleCart(this)">Remove from Cart</button>
+        </div>
+      <!-- Repeat for product2 - product12 -->
+      <!-- For brevity, just duplicate and change product names -->
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>2025 Ilocos Sur Website Project</p>
+  </footer>
+  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ilocos Sur - Contact Us</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <h1>Ilocos Sur</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Contact Us</h2>
+    <p>Bili na kayo, salamuch!. Reach out today!</p>
+  </section>
+
+  <!-- Contact Section -->
+  <main class="contact-container">
+    <section class="contact-form">
+      <h3>Send us a message</h3>
+      <form onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="text" id="title" placeholder="Your Title" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    <!-- Aside -->
+    <aside>
+      <img src="" alt="Profile" class="profile">
+      <h3>Contact Information</h3>
+      <p><b>Name:</b> Jetro Bal-ut</p>
+      <p><b>Email:</b> jetrobal-ut@gmail.com</p>
+      <p><b>Phone:</b> +63 912 345 6789</p>
+    </aside>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>2025 Ilocos Sur Website Project</p>
+  </footer>
+</body>
+<style>
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 10px; padding: 15px;
+}
+
+header {
+  background: black; color: white; padding: 5px;
+}
+
+nav {
+  display: flex; justify-content: space-between; align-items: center;
+}
+
+nav ul {
+  list-style: none; display: flex; gap: 25px;
+}
+
+nav ul li a {
+  color: white; text-decoration: underline;
+}
+
+.hero {
+  background: url("../assets/images/hero.jpg") no-repeat center center/cover;
+  color: white; text-align: center; padding: 60px 20px;
+}
+
+.tourist, .products {
+  display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;
+  padding: 20px;
+}
+
+.tourist div, .card {
+  border: 1px solid black; border-radius: 5px; padding: 10px; width: 250px;
+}
+
+.card img, .tourist img {
+  width: 100%; border-radius: 5px;
+}
+
+.contact-container {
+  display: flex; gap: 20px; padding: 20px;
+}
+
+.contact-form {
+  flex: 3;
+}
+
+aside {
+  flex: 1; background: black; padding: 10px;
+}
+
+aside img.profile {
+  width: 10px; border-radius: 10px;
+}
+
+footer {
+  background: black; color: white; text-align: center; padding: 15px;
+}
+</style>
+</html>
